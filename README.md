@@ -10,7 +10,7 @@
 ## 🎨 Theme & Architecture (Tomasz Gajda Design System)
 
 Built based on the iconic **Tomasz Gajda Figma Community Portfolio Template** (`node-id: 7-4`):
-- **Hero Depth Showcase**: Overlapping panoramic cover banner (`images/cover.jpg`) with portrait photo (`images/profile.jpg`), elevated 3D depth shadows, active status badge, and Department of Economics branding.
+- **Live Google Drive DP & Cover Auto-Sync (`drive-sync.js`)**: Automatically scans the linked Google Drive folder (`1FuAj4eRImQEsglTggJXU5qlPPM1onbFq`) on every visit for `cover.png` and `dp.png` (case-insensitive), resolving freshly signed Google CDN URLs so replacing either image immediately reflects on the live site without editing code or committing to GitHub. Includes emergency local fallbacks (`images/cover.jpg`, `images/profile.jpg`) when offline.
 - **Dedicated Curriculum Vitae Subpage (`cv.html`)**: Complete, official CV formatted as a clean printable document with quick "Print Direct" and "Download PDF (Drive)" buttons.
 - **Direct Form Email Delivery to `inboxashikulislam@gmail.com`**: Integrated via FormSubmit AJAX service so inquiries sent through the contact form are dispatched immediately to Ashikul's primary email address with mailto fallback.
 - **Top-Right Dark/Light Mode Switcher**: Dedicated theme switcher icon that smoothly transitions between Daylight and Dusk (dark) modes with persistent state in `localStorage`.
