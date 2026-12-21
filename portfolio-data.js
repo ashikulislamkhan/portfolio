@@ -3,8 +3,8 @@
  * ASHIKUL ISLAM KHAN - PORTFOLIO CONFIGURATION DATA STORE
  * =========================================================================
  * 
- * 💡 EDITING GUIDE (GitHub-First):
- * You can edit this file directly on GitHub by pressing the pencil icon or '.'!
+ * EDITING GUIDE (GitHub-First):
+ * Edit this file directly on GitHub by pressing the pencil icon or '.'!
  * Every segment of the portfolio renders dynamically from this configuration.
  * =========================================================================
  */
@@ -15,13 +15,15 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   profile: {
     fullName: "Ashikul Islam Khan",
+    legalName: "Md. Ashikul Islam",
     headline: "Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist",
     location: "Shahbag, Dhaka, Bangladesh",
+    locationUrl: "https://maps.app.goo.gl/mC5X7Nu9E2LEFtUC8",
     email: "inboxashikulislam@gmail.com",
     academicEmail: "s-2022112154@econ.du.ac.bd",
     phone: "+880 1753-932582",
     institution: "Department of Economics, University of Dhaka",
-    statusBadge: "Final Year Undergraduate · Available for Research, Analytics & Creative Roles",
+    statusBadge: "Final-Year Economics Undergraduate · Available Full-Time from Jan 2027",
     
     localAvatarFallback: "images/profile.jpg",
     localCoverFallback: "images/cover.jpg",
@@ -38,11 +40,11 @@ const PORTFOLIO_DATA = {
       fallbackCoverFileId: "1Dk0RN3GHEtjhmo3mSIWDaxehFmhE5TpN"
     },
     
-    summary: "Analytical and creative Economics undergraduate at the University of Dhaka. Combines a strong foundation in development economics and data analysis (SQL, Python, Power BI) with advanced skills in graphic design, cinematography, and video editing. Recognized for published policy research on energy justice and organizational leadership. Seeking roles that leverage both evidence-based research and impactful visual storytelling.",
+    summary: "Proactive, results-driven Final-Year Economics undergraduate at the University of Dhaka (available full-time from Jan 2027) combining quantitative data analysis (Advanced Excel, SQL, Python, Power BI), empirical policy research, and cross-functional operations leadership. Proven track record directing flagship events for 500+ participants, managing operations for a 200+ member organization, securing 5+ corporate brand sponsorships, publishing energy justice policy research, and producing 80+ high-impact branding and media assets.",
     
     socials: {
       portfolio: "https://ashikulislamkhan.github.io/portfolio/",
-      linkedin: "https://linkedin.com/in/ashikul-islam-khan",
+      linkedin: "https://www.linkedin.com/in/ashikul-islam-khan/",
       github: "https://github.com/ashikulislamkhan",
       researchgate: "https://www.researchgate.net/profile/Ashikul-Islam-Khan",
       googlescholar: "https://scholar.google.com/citations?hl=en&authuser=3&user=39HR9nwAAAAJ",
@@ -60,47 +62,81 @@ const PORTFOLIO_DATA = {
   },
 
   // -----------------------------------------------------------------------
-  // 2. CORE COMPETENCIES (Categorized)
+  // 2. CORE COMPETENCIES (ATS-Optimized Categorization)
   // -----------------------------------------------------------------------
   competencies: [
     {
-      category: "Research & Economics",
-      icon: "trending-up",
-      skills: ["Policy Research", "Development Economics", "Econometrics", "Data Analysis", "Academic Writing", "Policy Analysis"]
-    },
-    {
-      category: "Technical Skills",
+      category: "Business & Data Analytics",
       icon: "cpu",
-      skills: ["SQL", "Python", "Power BI", "Advanced Excel", "Microsoft Office Suite", "Data Visualization"]
+      skills: [
+        "Data Analysis",
+        "Microsoft Excel (Advanced)",
+        "SQL",
+        "Power BI",
+        "Python",
+        "Business Research",
+        "Econometrics",
+        "Data Visualization",
+        "Problem Solving"
+      ]
     },
     {
-      category: "Creative & Design Skills",
-      icon: "film",
-      skills: ["Graphic Design", "Video Editing", "Cinematography", "Visual Storytelling", "Branding & Social Media Design"]
+      category: "Economics & Policy Research",
+      icon: "trending-up",
+      skills: [
+        "Development Economics",
+        "Policy Research",
+        "Policy Evaluation",
+        "Monetary Economics",
+        "Literature Reviews",
+        "Academic Writing",
+        "Energy & Climate Policy"
+      ]
     },
     {
-      category: "Professional Skills",
+      category: "Operations & Leadership",
       icon: "award",
-      skills: ["Leadership", "Communication", "Project Management", "Public Speaking & Presentation", "Team Collaboration", "Climate Advocacy"]
+      skills: [
+        "Cross-Functional Leadership",
+        "Business Operations",
+        "Project Coordination",
+        "Stakeholder Management",
+        "Corporate Sponsorships",
+        "Communication",
+        "Time Management",
+        "Adaptability"
+      ]
+    },
+    {
+      category: "Technical, Content & Media",
+      icon: "film",
+      skills: [
+        "Microsoft Office Suite (PowerPoint, Word, Outlook)",
+        "Google Workspace",
+        "Graphic Design",
+        "Canva",
+        "Video Editing",
+        "Cinematography",
+        "Brand Identity & Visual Storytelling"
+      ]
     }
   ],
 
   // -----------------------------------------------------------------------
-  // 3. PROFESSIONAL EXPERIENCE (Workplaces)
+  // 3. PROFESSIONAL EXPERIENCE (Workplaces & Policy Appointments)
   // -----------------------------------------------------------------------
   workExperience: [
     {
       id: "iisppr-intern",
       role: "Research Intern",
       organization: "International Institute of SDGs & Public Policy Research (IISPPR)",
-      location: "Remote",
-      period: "September 2026 – Present",
-      type: "Research & Public Policy",
+      location: "India (Remote)",
+      period: "Sep 2026 – Oct 2026",
+      type: "Policy Research & Data Evaluation",
       responsibilities: [
-        "Conduct research on Sustainable Development Goals and public policy.",
-        "Assist in literature reviews, policy analysis, and research documentation.",
-        "Collaborate with researchers on policy evaluation projects.",
-        "Strengthen analytical and evidence-based research skills."
+        "Conducted structured literature reviews across 45+ academic and policy sources on Sustainable Development Goals (SDGs).",
+        "Analyzed 12 qualitative and quantitative datasets to support empirical policy evaluation.",
+        "Authored 15+ policy briefs and research reports supporting ongoing international development projects."
       ]
     },
     {
@@ -108,16 +144,15 @@ const PORTFOLIO_DATA = {
       role: "Youth Parliamentarian",
       organization: "Consumers Association of Bangladesh (CAB)",
       location: "Dhaka, Bangladesh",
-      period: "September 2025 – Present",
-      type: "Policy & Energy Governance",
+      period: "Nov 2025 – Present",
+      type: "Policy Research & Stakeholder Advocacy",
       achievements: [
-        "Authored and published a policy paper on Energy Justice and Consumer Rights in the CAB Youth Parliament 2025 Handbook.",
-        "Presented research findings before national leaders, policymakers, and stakeholders."
+        "Authored and published 1 conference paper on Energy Justice and Consumer Rights in the CAB Youth Parliament 2025 Handbook."
       ],
       responsibilities: [
-        "Conduct policy research on consumer rights, energy justice, and sustainable governance.",
-        "Participate in parliamentary sessions, seminars, press briefings, and policy discussions.",
-        "Collaborate with Youth Parliament members on CAB's 13-point Energy Justice agenda."
+        "Delivered policy presentations to national policymakers and industry stakeholders, strengthening executive communication and stakeholder management.",
+        "Authored and published 1 conference paper on Energy Justice and Consumer Rights in the CAB Youth Parliament 2025 Handbook, contributing to evidence-based policy discourse.",
+        "Collaborated with Youth Parliament delegates to conduct policy research and draft actionable recommendations on energy justice, consumer rights, and sustainable energy governance."
       ]
     },
     {
@@ -126,21 +161,20 @@ const PORTFOLIO_DATA = {
       organization: "Political and Policy Science Research Foundation (PPSRF)",
       location: "Dhaka, Bangladesh",
       period: "May 2025 – Present",
-      type: "Design & Communications",
+      type: "Brand Identity & Communications",
       achievements: [
-        "Designed official visual materials for the 1st Political Science Conference.",
-        "Selected as Graphic Designer for the World Democracy Congress."
+        "Designed 30+ official branding assets for the 1st Political Science Conference and World Democracy Congress."
       ],
       responsibilities: [
-        "Designed branding, promotional, and event materials for conferences and institutional activities.",
-        "Collaborated with organizing committees on digital and print communications.",
-        "Maintained design consistency across digital and print media."
+        "Designed 30+ branding and promotional assets for the 1st Political Science Conference and the World Democracy Congress, strengthening PPSRF's institutional visual identity.",
+        "Produced 50+ digital and print communication materials for national academic and policy summits, ensuring cross-platform brand consistency.",
+        "Collaborated with 3+ organizing committees to deliver high-impact visual designs that expanded event promotion and participant engagement."
       ]
     }
   ],
 
   // -----------------------------------------------------------------------
-  // 4. LEADERSHIP EXPERIENCE
+  // 4. LEADERSHIP & OPERATIONS EXPERIENCE
   // -----------------------------------------------------------------------
   leadershipExperience: [
     {
@@ -148,47 +182,37 @@ const PORTFOLIO_DATA = {
       role: "Vice President (Administration)",
       organization: "Economics Cultural Club, University of Dhaka",
       location: "Dhaka, Bangladesh",
-      period: "September 2024 – Present",
-      tagline: "Previously served as Secretary (Talent Acquisition)",
+      period: "Oct 2026 – Present",
+      tagline: "Operations, Talent Acquisition & Corporate Partnerships",
       responsibilities: [
-        "Lead club administration and executive operations.",
-        "Coordinate large-scale university events.",
-        "Manage organizing committees and volunteers."
+        "Led talent selection for 100+ applicants across 2 ECC Talent Hunts and directed 2 flagship events attended by 500+ participants, coordinating 30+ volunteers and cross-functional organizing committees.",
+        "Owned end-to-end administrative operations for a 200+ member organization, resolving operational bottlenecks across 3+ cross-functional committees.",
+        "Pitched and secured corporate sponsorship partnerships with 5+ brands, managing external client communication, deliverables, and post-event reporting.",
+        "Directed, filmed, and produced 4 promotional media campaigns for ECC flagship events (direction, cinematography, acting, content creation, and post-production) to strengthen event branding and audience engagement."
       ]
     },
     {
       id: "esc-member",
       role: "Associate Member",
-      organization: "Economics Study Center",
+      organization: "Economics Study Center, University of Dhaka",
       location: "Dhaka, Bangladesh",
-      period: "May 2024 – October 2026",
+      period: "Sep 2025 – Oct 2026",
       responsibilities: [
-        "Organized Bangladesh Economics Summit.",
-        "Coordinated seminars, workshops, and academic events.",
-        "Worked with internal and external stakeholders."
+        "Coordinated logistics and operations for the 6th and 7th Bangladesh Economics Summits, supporting smooth execution of flagship national academic events.",
+        "Directed, filmed, and edited the official promotional video for the 6th Bangladesh Economics Summit, enhancing event branding and digital outreach.",
+        "Produced the promotional campaign for the BES 2025 EconQuest Economics Olympiad, leading cinematography and post-production to drive audience engagement."
       ]
     },
     {
       id: "eca-associate",
       role: "Associate (Organizing)",
-      organization: "Economics Career Alliance",
+      organization: "Economics Career Alliance, University of Dhaka",
       location: "Dhaka, Bangladesh",
-      period: "October 2023 – October 2026",
+      period: "Sep 2025 – Oct 2026",
       responsibilities: [
-        "Assisted in organizing career expos, competitions, and departmental events.",
-        "Managed logistics and participant coordination."
-      ]
-    },
-    {
-      id: "aranyak-coordinator",
-      role: "Joint Coordinator of E3F",
-      organization: "ARANYAK",
-      location: "Barishal, Bangladesh",
-      period: "2021 – 2023",
-      responsibilities: [
-        "Led environmental awareness initiatives.",
-        "Organized tree plantation and sustainability campaigns.",
-        "Coordinated community outreach activities."
+        "Coordinated logistics for 3 flagship career events attended by 500+ participants, ensuring reliable execution through structured stakeholder coordination.",
+        "Collaborated with 20+ volunteers and organizing members to deliver career development and student engagement initiatives.",
+        "Directed and filmed the ECA Orientation Promo 2025, increasing digital outreach and strengthening ECA's campus brand visibility."
       ]
     }
   ],
@@ -200,11 +224,11 @@ const PORTFOLIO_DATA = {
     {
       id: "inflation-targeting-2026",
       title: "Should Bangladesh Bank's Policy Move Towards Inflation Targeting?",
-      genre: "Monetary Economics Paper (2026)",
+      genre: "Monetary Economics Paper (Jan 2026)",
       institution: "Department of Economics, University of Dhaka",
       location: "Dhaka, Bangladesh",
-      status: "Unpublished",
-      description: "Analyzed 27 years of Bangladesh Bank data using exchange rate pass-through analysis to evaluate the feasibility of inflation targeting.",
+      status: "Unpublished Working Paper",
+      description: "Analyzed 27 years of Bangladesh Bank macroeconomic data to evaluate the feasibility of inflation targeting using exchange rate pass-through econometric analysis.",
       link: "https://www.researchgate.net/publication/414671158_Should_Bangladesh_Bank's_policy_move_towards_inflation_targeting_Should_Bangladesh_Bank's_policy_move_towards_inflation_targeting_Prepared_by_-_The_Rational_Minds",
       bibtex: `@article{khan2026inflation,
   title={Should Bangladesh Bank's Policy Move Towards Inflation Targeting?},
@@ -218,11 +242,11 @@ const PORTFOLIO_DATA = {
     {
       id: "cuban-development-puzzle-2025",
       title: "The Cuban Development Puzzle: Resilience, Human Capital, and the Dilemma of Reform",
-      genre: "Development Economics Paper (2025)",
+      genre: "Development Economics Paper (Dec 2025)",
       institution: "Department of Economics, University of Dhaka",
       location: "Dhaka, Bangladesh",
-      status: "Unpublished",
-      description: "Examined Cuba's development model, institutional reforms, human development, resilience, and policy challenges.",
+      status: "Unpublished Working Paper",
+      description: "Examined Cuba's development model by analyzing the relationship between human development, economic performance, institutional reforms, resilience, human capital, and sustainable development policy challenges.",
       link: "https://www.researchgate.net/publication/414824231_The_Cuban_Development_Puzzle",
       bibtex: `@article{khan2025cuba,
   title={The Cuban Development Puzzle: Resilience, Human Capital, and the Dilemma of Reform},
@@ -239,8 +263,8 @@ const PORTFOLIO_DATA = {
       genre: "Conference Paper (Nov 2025)",
       institution: "CAB Youth Parliament 2025",
       location: "Dhaka, Bangladesh",
-      status: "Published, CAB Youth Parliament 2025 Handbook",
-      description: "Examined energy justice, renewable energy governance, and consumer rights in Bangladesh.",
+      status: "Published · CAB Youth Parliament 2025 Handbook",
+      description: "Examined energy justice, consumer rights, renewable energy governance, and climate justice in Bangladesh.",
       link: "https://www.researchgate.net/publication/415124221_Energy_Justice_in_Protecting_Energy_Rights",
       bibtex: `@inproceedings{khan2025energyjustice,
   title={Energy Justice in Protecting Energy Rights},
@@ -258,33 +282,37 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   projects: [
     {
-      name: "AirShare",
-      tagline: "Free Cloud File Sharing Platform",
-      description: "A fast, fully free web-based file-sharing cloud utility designed for effortless peer-to-peer file transfer.",
-      stack: ["JavaScript", "Cloud API", "Web Application"],
-      liveUrl: "https://ashikulislamkhan.github.io/airshare/",
-      githubUrl: "https://github.com/ashikulislamkhan"
-    },
-    {
       name: "KonVert",
+      period: "Oct 2026",
       tagline: "100% Client-Side Offline File Converter",
-      description: "A secure, privacy-first file converting website that processes documents and media fully offline within your browser.",
+      description: "Engineered a 100% client-side offline file converter using WebAssembly and JavaScript, enabling secure, privacy-first document and media conversion without server processing.",
       stack: ["WebAssembly", "JavaScript", "HTML5 API"],
       liveUrl: "https://ashikulislamkhan.github.io/Konvert/",
       githubUrl: "https://github.com/ashikulislamkhan"
     },
     {
       name: "FrameFuse",
+      period: "Sep 2026",
       tagline: "Offline Social Media Frame Applicator",
-      description: "A fully offline canvas tool for overlaying campaign badges, graduation borders, and event frames onto profile pictures.",
+      description: "Built an offline profile frame application using HTML5 Canvas and JavaScript, enabling high-performance client-side image processing for campaign, graduation, and event overlays.",
       stack: ["HTML5 Canvas", "JavaScript", "Image Processing"],
       liveUrl: "https://ashikulislamkhan.github.io/framefuse/",
       githubUrl: "https://github.com/ashikulislamkhan"
     },
     {
+      name: "AirShare",
+      period: "Jan 2026",
+      tagline: "Cloud File Sharing Platform",
+      description: "Developed a full-stack cloud file-sharing platform with secure authentication, chunked file uploads, and real-time file management, enabling scalable cross-device file sharing.",
+      stack: ["JavaScript", "Cloud Storage", "Real-Time Sync"],
+      liveUrl: "https://ashikulislamkhan.github.io/airshare/",
+      githubUrl: "https://github.com/ashikulislamkhan"
+    },
+    {
       name: "A2Y",
+      period: "2025",
       tagline: "Anonymous Web-Based Texting App",
-      description: "A minimalist anonymous communication web application focused on instant, privacy-conscious ephemeral text messages.",
+      description: "Built a minimalist anonymous communication web application focused on instant, privacy-conscious ephemeral messaging.",
       stack: ["WebSockets", "JavaScript", "Responsive UI"],
       liveUrl: "https://anonymous2you.github.io/anonymous2you/",
       githubUrl: "https://github.com/ashikulislamkhan"
@@ -301,7 +329,7 @@ const PORTFOLIO_DATA = {
       category: "Graphics Design and Branding",
       role: "Lead Graphic Designer",
       year: "2025",
-      description: "Designed every conference material, worked for branding, press releases, banner graphics, and comprehensive printing collateral.",
+      description: "Designed 30+ conference branding and promotional assets alongside 50+ print and digital communication materials, banner graphics, and press collateral.",
       link: "https://drive.google.com/drive/u/3/folders/1t1Lb46hnu_ZShuSxa8_DAmGXiSoyJPg0"
     },
     {
@@ -310,7 +338,7 @@ const PORTFOLIO_DATA = {
       category: "Graphics Design and Branding",
       role: "Lead Graphic Designer",
       year: "2025",
-      description: "Designed every conference material, worked for branding, press releases, digital assets, and high-impact printing collateral.",
+      description: "Directed end-to-end conference visual identity, branding collateral, digital campaign templates, and print-ready production materials.",
       link: "https://drive.google.com/drive/u/3/folders/1t1Lb46hnu_ZShuSxa8_DAmGXiSoyJPg0"
     },
     {
@@ -328,7 +356,7 @@ const PORTFOLIO_DATA = {
       category: "Video Production",
       role: "Scripting, Acting & Full Edit",
       year: "2025",
-      description: "Conceptualization, acting, scriptwriting, and editing for the national EconQuest Economics Olympiad promo video.",
+      description: "Conceptualization, acting, scriptwriting, and post-production for the national EconQuest Economics Olympiad promo video.",
       link: "https://youtu.be/R9BU7k6T4Z0?si=aj8ZzO_DnPTXthxL"
     },
     {
@@ -342,7 +370,7 @@ const PORTFOLIO_DATA = {
     },
     {
       type: "video",
-      title: "ECC Saytajit Ray Birthday Tribute Reel 2026",
+      title: "ECC Satyajit Ray Birthday Tribute Reel 2026",
       category: "Visual Storytelling",
       role: "Visual Storytelling & Editing",
       year: "2026",
@@ -385,17 +413,17 @@ const PORTFOLIO_DATA = {
     {
       degree: "Bachelor of Social Science (BSS) in Economics",
       institution: "University of Dhaka",
-      timeline: "Final Year Undergraduate",
+      timeline: "Final Year — Available Full-Time from Jan 2027",
       location: "Dhaka, Bangladesh"
     },
     {
-      degree: "Higher Secondary Certificate (HSC) in Humanities",
+      degree: "Higher Secondary Certificate (HSC)",
       institution: "Amrita Lal Dey College, Barishal",
       timeline: "GPA: 5.00 / 5.00",
       location: "Barishal, Bangladesh"
     },
     {
-      degree: "Secondary School Certificate (SSC) in Humanities",
+      degree: "Secondary School Certificate (SSC)",
       institution: "Kaunia Govt. Secondary School, Barishal",
       timeline: "GPA: 5.00 / 5.00",
       location: "Barishal, Bangladesh"
@@ -403,39 +431,74 @@ const PORTFOLIO_DATA = {
   ],
 
   // -----------------------------------------------------------------------
-  // 9. TRAINING & CERTIFICATIONS
+  // 9. TRAINING & CERTIFICATIONS (Verified Credential Links)
   // -----------------------------------------------------------------------
   certifications: [
     {
-      title: "Students in Energy Security and Just Energy Transition Workshop",
+      title: "Ace the Aptitude Test",
+      issuer: "Grameenphone Academy",
+      year: "2026",
+      link: "https://www.grameenphone.academy/cert/2d8a5c570efd"
+    },
+    {
+      title: "Build ATS-Winning CV",
+      issuer: "Grameenphone Academy",
+      year: "2026",
+      link: "https://www.grameenphone.academy/cert/bf1a83aa8af1"
+    },
+    {
+      title: "Student in Energy Security and Just Energy Transition Workshop",
       issuer: "Consumers Association of Bangladesh (CAB)",
-      year: "2026"
+      year: "2026",
+      link: "https://drive.google.com/file/d/1WhxzsIf03oREfD_sdmOzn6oVpmzkIniW/view?usp=drive_link"
     },
     {
       title: "Climate and Environmental Policy 101",
       issuer: "ASEAN Youth Organization",
-      year: "2026"
+      year: "2026",
+      link: "https://aseanyouth.net/ayoacademy/certificates/ef0fd42750748c0e"
     },
     {
       title: "Air Diary Challenge",
       issuer: "Youth4Nature Fellowship Program",
-      year: "2026"
+      year: "2026",
+      link: "https://www.linkedin.com/in/ashikul-islam-khan/details/certifications/"
     }
   ],
 
   // -----------------------------------------------------------------------
-  // 10. VOLUNTEERING WORKS
+  // 10. VOLUNTEERING EXPERIENCE
   // -----------------------------------------------------------------------
   volunteering: [
     {
-      role: "Volunteer (Public Relations)",
-      organization: "South Asian Network on Economic Modelling (SANEM)",
-      description: "Supported public relations and participant engagement during the 8th SANEM Annual Economists' Conference."
+      role: "Campus Ambassador (University of Dhaka)",
+      organization: "Bangladesh Economics Olympiad",
+      period: "Dec 2026 – Jan 2027",
+      link: "https://www.linkedin.com/in/ashikul-islam-khan/details/volunteering-experiences/",
+      bullets: [
+        "Drove 50+ verified student registrations at the University of Dhaka through targeted campus outreach, peer engagement, and referral-based tracking.",
+        "Designed and executed digital promotional campaigns to raise awareness, communicate competition details, and maximize participation across student networks."
+      ]
     },
     {
-      role: "Volunteer (Logistics)",
-      organization: "Economics Study Center",
-      description: "Assisted with logistics for the 6th and 7th Bangladesh Economics Summit."
+      role: "Volunteer (Public Relations)",
+      organization: "South Asian Network on Economic Modelling (SANEM)",
+      period: "Feb 2025",
+      link: "https://www.linkedin.com/in/ashikul-islam-khan/details/volunteering-experiences/",
+      bullets: [
+        "Supported public relations and participant engagement for the 8th SANEM Annual Economists' Conference (SAEC) 2025.",
+        "Assisted in communication and coordination to ensure smooth conference operations."
+      ]
+    },
+    {
+      role: "Volunteer (Logistics and Room Management)",
+      organization: "Economics Study Center, University of Dhaka",
+      period: "Feb 2025, Apr 2026",
+      link: "https://www.linkedin.com/in/ashikul-islam-khan/details/volunteering-experiences/",
+      bullets: [
+        "Provided logistics and room management support for the 6th and 7th Bangladesh Economics Summit (BES) 2025 & 2026.",
+        "Assisted in coordinating event operations and participant management."
+      ]
     }
   ],
 
@@ -444,7 +507,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   languages: [
     { name: "Bangla", proficiency: "Native" },
-    { name: "English", proficiency: "Fluent (EF Set 75/100 C2 Proficient)", link: "https://cert.efset.org/Z1zq7f" }
+    { name: "English", proficiency: "C2 Fluent (EF Set 75/100 C2 Proficient)", link: "https://cert.efset.org/Z1zq7f" }
   ]
 };
 

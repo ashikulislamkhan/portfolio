@@ -289,7 +289,7 @@ function renderPortfolio(filterKey) {
         <article class="project-card">
           <div class="project-card-header">
             <span class="project-tag">Software / App</span>
-            <span class="project-status">Live Project</span>
+            <span class="project-status">${item.period || "Live Project"}</span>
           </div>
           <div class="project-card-body">
             <h3 class="project-title">${item.name}</h3>

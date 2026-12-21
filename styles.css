@@ -1428,14 +1428,79 @@ ul, ol {
   margin-bottom: 2.5rem;
 }
 
+.cv-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
 .cv-name {
   font-family: var(--font-heading);
-  font-size: 2.25rem;
+  font-size: 2.15rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0;
   color: var(--text-primary);
+}
+
+.cv-name-alias {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text-secondary);
+}
+
+.cv-availability-tag {
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.85rem;
+  border: 1.5px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.cv-impact-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.cv-impact-metric {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+  text-align: center;
+}
+
+.cv-impact-val {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+}
+
+.cv-impact-lbl {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  text-transform: uppercase;
 }
 
 .cv-tagline {
@@ -1549,6 +1614,15 @@ ul, ol {
   color: var(--text-primary);
 }
 
+.cv-entry-role a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cv-entry-role a:hover {
+  color: var(--accent-electric);
+}
+
 .cv-entry-date {
   font-family: var(--font-heading);
   font-size: 0.85rem;
@@ -1641,11 +1715,39 @@ ul, ol {
   color: var(--text-secondary);
 }
 
+.cv-edu-inst a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.cv-edu-inst a:hover {
+  color: var(--accent-electric);
+}
+
 .cv-cert-item {
   margin-bottom: 0.85rem;
   font-size: 0.9rem;
   color: var(--text-secondary);
   line-height: 1.5;
+}
+
+.cv-cert-item a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.cv-cert-item a:hover {
+  color: var(--accent-electric);
+}
+
+.cv-cert-year {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+  font-weight: 600;
 }
 
 .cv-lang-item {
@@ -1976,6 +2078,10 @@ ul, ol {
   }
 
   .cv-competencies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cv-impact-strip {
     grid-template-columns: repeat(2, 1fr);
   }
 
