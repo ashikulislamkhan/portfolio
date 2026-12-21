@@ -810,6 +810,22 @@ ul, ol {
   text-align: center;
 }
 
+.stat-item-link {
+  display: block;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.stat-item-link:hover {
+  border-color: var(--border-primary);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+
+.stat-item-link:hover .stat-number {
+  color: var(--accent-electric);
+}
+
 .stat-number {
   font-family: var(--font-heading);
   font-size: 0.95rem;
@@ -1636,6 +1652,17 @@ ul, ol {
   font-size: 0.92rem;
   color: var(--text-secondary);
   margin-bottom: 0.5rem;
+}
+
+.cv-lang-item a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.cv-lang-item a:hover {
+  color: var(--accent-electric);
 }
 
 /* ==========================================================================

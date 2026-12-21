@@ -119,12 +119,22 @@ function renderHeroProfile() {
   // Render Stats Grid
   const statsContainer = document.getElementById("heroStatsGrid");
   if (statsContainer && data.quickStats) {
-    statsContainer.innerHTML = data.quickStats.map(stat => `
-      <div class="stat-item">
-        <span class="stat-number">${stat.val}</span>
-        <span class="stat-label">${stat.label}</span>
-      </div>
-    `).join("");
+    statsContainer.innerHTML = data.quickStats.map(stat => {
+      if (stat.link) {
+        return `
+          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+            <span class="stat-number">${stat.val}</span>
+            <span class="stat-label">${stat.label} &#8599;</span>
+          </a>
+        `;
+      }
+      return `
+        <div class="stat-item">
+          <span class="stat-number">${stat.val}</span>
+          <span class="stat-label">${stat.label}</span>
+        </div>
+      `;
+    }).join("");
   }
 }
 

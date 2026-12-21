@@ -824,6 +824,22 @@ ul, ol {
   text-align: center;
 }
 
+.stat-item-link {
+  display: block;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.stat-item-link:hover {
+  border-color: var(--border-primary);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+
+.stat-item-link:hover .stat-number {
+  color: var(--accent-electric);
+}
+
 .stat-number {
   font-family: var(--font-heading);
   font-size: 0.95rem;
@@ -1652,6 +1668,17 @@ ul, ol {
   margin-bottom: 0.5rem;
 }
 
+.cv-lang-item a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.cv-lang-item a:hover {
+  color: var(--accent-electric);
+}
+
 /* ==========================================================================
    Contact Section
    ========================================================================== */
@@ -2140,7 +2167,7 @@ const PORTFOLIO_DATA = {
       { label: "University", val: "University of Dhaka" },
       { label: "Program", val: "BSS Economics (Final Year)" },
       { label: "Research Manuscripts", val: "3 Papers" },
-      { label: "English Proficiency", val: "Duolingo 129" }
+      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f" }
     ]
   },
 
@@ -2529,7 +2556,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   languages: [
     { name: "Bangla", proficiency: "Native" },
-    { name: "English", proficiency: "Fluent (Duolingo English Test Score: 129)" }
+    { name: "English", proficiency: "Fluent (EF Set 75/100 C2 Proficient)", link: "https://cert.efset.org/Z1zq7f" }
   ]
 };
 
@@ -3356,10 +3383,10 @@ if (typeof window !== "undefined") {
                   <span class="stat-number">3 Papers</span>
                   <span class="stat-label">Policy Research</span>
                 </div>
-                <div class="stat-item">
-                  <span class="stat-number">Score: 129</span>
-                  <span class="stat-label">Duolingo English</span>
-                </div>
+                <a href="https://cert.efset.org/Z1zq7f" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+                  <span class="stat-number">EF Set 75/100 C2 Proficient</span>
+                  <span class="stat-label">English Proficiency &#8599;</span>
+                </a>
               </div>
 
               <div class="profile-contact-quick">
@@ -3854,12 +3881,22 @@ function renderHeroProfile() {
   // Render Stats Grid
   const statsContainer = document.getElementById("heroStatsGrid");
   if (statsContainer && data.quickStats) {
-    statsContainer.innerHTML = data.quickStats.map(stat => `
-      <div class="stat-item">
-        <span class="stat-number">${stat.val}</span>
-        <span class="stat-label">${stat.label}</span>
-      </div>
-    `).join("");
+    statsContainer.innerHTML = data.quickStats.map(stat => {
+      if (stat.link) {
+        return `
+          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+            <span class="stat-number">${stat.val}</span>
+            <span class="stat-label">${stat.label} &#8599;</span>
+          </a>
+        `;
+      }
+      return `
+        <div class="stat-item">
+          <span class="stat-number">${stat.val}</span>
+          <span class="stat-label">${stat.label}</span>
+        </div>
+      `;
+    }).join("");
   }
 }
 

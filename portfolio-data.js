@@ -55,7 +55,7 @@ const PORTFOLIO_DATA = {
       { label: "University", val: "University of Dhaka" },
       { label: "Program", val: "BSS Economics (Final Year)" },
       { label: "Research Manuscripts", val: "3 Papers" },
-      { label: "English Proficiency", val: "Duolingo 129" }
+      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f" }
     ]
   },
 
@@ -444,7 +444,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   languages: [
     { name: "Bangla", proficiency: "Native" },
-    { name: "English", proficiency: "Fluent (Duolingo English Test Score: 129)" }
+    { name: "English", proficiency: "Fluent (EF Set 75/100 C2 Proficient)", link: "https://cert.efset.org/Z1zq7f" }
   ]
 };
 
