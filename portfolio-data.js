@@ -15,7 +15,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   profile: {
     fullName: "Ashikul Islam Khan",
-    headline: "Economics Undergraduate | Research Enthusiast | Aspiring Data Analyst | Graphic Designer | Video Editor | Climate Activist",
+    headline: "Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist",
     location: "Shahbag, Dhaka, Bangladesh",
     email: "inboxashikulislam@gmail.com",
     academicEmail: "s-2022112154@econ.du.ac.bd",
@@ -52,10 +52,10 @@ const PORTFOLIO_DATA = {
     },
 
     quickStats: [
-      { label: "University", val: "University of Dhaka" },
-      { label: "Program", val: "BSS Economics (Final Year)" },
-      { label: "Research Manuscripts", val: "3 Papers" },
-      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f" }
+      { label: "University", val: "University of Dhaka", link: "https://www.du.ac.bd/", title: "Visit University of Dhaka Website" },
+      { label: "Program", val: "BSS Economics (Final Year)", link: "https://www.linkedin.com/in/ashikul-islam-khan/", title: "View LinkedIn Profile" },
+      { label: "Research Manuscripts", val: "3 Papers", link: "https://www.researchgate.net/profile/Ashikul-Islam-Khan", title: "View ResearchGate Profile" },
+      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f", title: "View Verified EF SET Certificate" }
     ]
   },
 

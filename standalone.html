@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ashikul Islam Khan | Portfolio & Curriculum Vitae</title>
-  <meta name="description" content="Portfolio of Ashikul Islam Khan — Economics Undergraduate at University of Dhaka, Policy Research Enthusiast, Aspiring Data Analyst, Graphic Designer, Video Editor, Climate Activist.">
+  <meta name="description" content="Portfolio of Ashikul Islam Khan — Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist.">
   
   <!-- Tomasz Gajda Signature Fonts: Montserrat & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2127,7 +2127,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   profile: {
     fullName: "Ashikul Islam Khan",
-    headline: "Economics Undergraduate | Research Enthusiast | Aspiring Data Analyst | Graphic Designer | Video Editor | Climate Activist",
+    headline: "Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist",
     location: "Shahbag, Dhaka, Bangladesh",
     email: "inboxashikulislam@gmail.com",
     academicEmail: "s-2022112154@econ.du.ac.bd",
@@ -2164,10 +2164,10 @@ const PORTFOLIO_DATA = {
     },
 
     quickStats: [
-      { label: "University", val: "University of Dhaka" },
-      { label: "Program", val: "BSS Economics (Final Year)" },
-      { label: "Research Manuscripts", val: "3 Papers" },
-      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f" }
+      { label: "University", val: "University of Dhaka", link: "https://www.du.ac.bd/", title: "Visit University of Dhaka Website" },
+      { label: "Program", val: "BSS Economics (Final Year)", link: "https://www.linkedin.com/in/ashikul-islam-khan/", title: "View LinkedIn Profile" },
+      { label: "Research Manuscripts", val: "3 Papers", link: "https://www.researchgate.net/profile/Ashikul-Islam-Khan", title: "View ResearchGate Profile" },
+      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f", title: "View Verified EF SET Certificate" }
     ]
   },
 
@@ -3308,7 +3308,7 @@ if (typeof window !== "undefined") {
             <h1 class="hero-name" id="heroFullName">Ashikul Islam Khan</h1>
             
             <div class="hero-tagline" id="heroTagline">
-              Economics Undergraduate | Research Enthusiast | Aspiring Data Analyst | Graphic Designer | Video Editor | Climate Activist
+              Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist
             </div>
 
             <p class="hero-bio" id="heroBio">
@@ -3371,19 +3371,19 @@ if (typeof window !== "undefined") {
               </div>
 
               <div class="profile-stats-grid" id="heroStatsGrid">
-                <div class="stat-item">
+                <a href="https://www.du.ac.bd/" target="_blank" rel="noopener" class="stat-item stat-item-link" title="Visit University of Dhaka Website">
                   <span class="stat-number">University of Dhaka</span>
-                  <span class="stat-label">Institution</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">Final Year</span>
-                  <span class="stat-label">BSS Economics</span>
-                </div>
-                <div class="stat-item">
+                  <span class="stat-label">University &#8599;</span>
+                </a>
+                <a href="https://www.linkedin.com/in/ashikul-islam-khan/" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View LinkedIn Profile">
+                  <span class="stat-number">BSS Economics (Final Year)</span>
+                  <span class="stat-label">Program &#8599;</span>
+                </a>
+                <a href="https://www.researchgate.net/profile/Ashikul-Islam-Khan" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View ResearchGate Profile">
                   <span class="stat-number">3 Papers</span>
-                  <span class="stat-label">Policy Research</span>
-                </div>
-                <a href="https://cert.efset.org/Z1zq7f" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+                  <span class="stat-label">Research Manuscripts &#8599;</span>
+                </a>
+                <a href="https://cert.efset.org/Z1zq7f" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified EF SET Certificate">
                   <span class="stat-number">EF Set 75/100 C2 Proficient</span>
                   <span class="stat-label">English Proficiency &#8599;</span>
                 </a>
@@ -3884,7 +3884,7 @@ function renderHeroProfile() {
     statsContainer.innerHTML = data.quickStats.map(stat => {
       if (stat.link) {
         return `
-          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="${stat.title || ('Open ' + stat.val)}">
             <span class="stat-number">${stat.val}</span>
             <span class="stat-label">${stat.label} &#8599;</span>
           </a>

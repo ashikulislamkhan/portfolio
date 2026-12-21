@@ -122,7 +122,7 @@ function renderHeroProfile() {
     statsContainer.innerHTML = data.quickStats.map(stat => {
       if (stat.link) {
         return `
-          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="View Verified Certificate">
+          <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="${stat.title || ('Open ' + stat.val)}">
             <span class="stat-number">${stat.val}</span>
             <span class="stat-label">${stat.label} &#8599;</span>
           </a>
