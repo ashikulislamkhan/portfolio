@@ -822,7 +822,8 @@ ul, ol {
   transform: translateY(-1px);
 }
 
-.stat-item-link:hover .stat-number {
+.stat-item-link:hover .stat-number,
+.stat-item-link:hover .stat-subnumber {
   color: var(--accent-electric);
 }
 
@@ -833,6 +834,15 @@ ul, ol {
   color: var(--text-primary);
   display: block;
   margin-bottom: 0.15rem;
+}
+
+.stat-subnumber {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 0.2rem;
 }
 
 .stat-label {

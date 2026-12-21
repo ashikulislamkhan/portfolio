@@ -120,10 +120,12 @@ function renderHeroProfile() {
   const statsContainer = document.getElementById("heroStatsGrid");
   if (statsContainer && data.quickStats) {
     statsContainer.innerHTML = data.quickStats.map(stat => {
+      const subHtml = stat.subval ? `<span class="stat-subnumber">${stat.subval}</span>` : "";
       if (stat.link) {
         return `
           <a href="${stat.link}" target="_blank" rel="noopener" class="stat-item stat-item-link" title="${stat.title || ('Open ' + stat.val)}">
             <span class="stat-number">${stat.val}</span>
+            ${subHtml}
             <span class="stat-label">${stat.label} &#8599;</span>
           </a>
         `;
@@ -131,6 +133,7 @@ function renderHeroProfile() {
       return `
         <div class="stat-item">
           <span class="stat-number">${stat.val}</span>
+          ${subHtml}
           <span class="stat-label">${stat.label}</span>
         </div>
       `;

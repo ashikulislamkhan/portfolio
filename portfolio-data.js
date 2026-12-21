@@ -57,7 +57,7 @@ const PORTFOLIO_DATA = {
       { label: "University", val: "University of Dhaka", link: "https://www.du.ac.bd/", title: "Visit University of Dhaka Website" },
       { label: "Program", val: "BSS Economics (Final Year)", link: "https://www.linkedin.com/in/ashikul-islam-khan/", title: "View LinkedIn Profile" },
       { label: "Research Manuscripts", val: "3 Papers", link: "https://www.researchgate.net/profile/Ashikul-Islam-Khan", title: "View ResearchGate Profile" },
-      { label: "English Proficiency", val: "EF Set 75/100 C2 Proficient", link: "https://cert.efset.org/Z1zq7f", title: "View Verified EF SET Certificate" }
+      { label: "English Proficiency", val: "EF Set 75/100", subval: "C2 Proficient", link: "https://cert.efset.org/Z1zq7f", title: "View Verified EF SET Certificate" }
     ]
   },
 
@@ -507,7 +507,7 @@ const PORTFOLIO_DATA = {
   // -----------------------------------------------------------------------
   languages: [
     { name: "Bangla", proficiency: "Native" },
-    { name: "English", proficiency: "C2 Fluent (EF Set 75/100 C2 Proficient)", link: "https://cert.efset.org/Z1zq7f" }
+    { name: "English", proficiency: "C2 Proficient · EF Set 75/100", link: "https://cert.efset.org/Z1zq7f" }
   ]
 };
 
