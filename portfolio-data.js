@@ -43,7 +43,7 @@ const PORTFOLIO_DATA = {
     summary: "Proactive, results-driven Final-Year Economics undergraduate at the University of Dhaka (available full-time from Jan 2027) combining quantitative data analysis (Advanced Excel, SQL, Python, Power BI), empirical policy research, and cross-functional operations leadership. Proven track record directing flagship events for 500+ participants, managing operations for a 200+ member organization, securing 5+ corporate brand sponsorships, publishing energy justice policy research, and producing 80+ high-impact branding and media assets.",
     
     socials: {
-      portfolio: "https://ashikulislamkhan.github.io/portfolio/",
+      portfolio: "https://ashikulislamkhan.github.io/",
       linkedin: "https://www.linkedin.com/in/ashikul-islam-khan/",
       github: "https://github.com/ashikulislamkhan",
       researchgate: "https://www.researchgate.net/profile/Ashikul-Islam-Khan",

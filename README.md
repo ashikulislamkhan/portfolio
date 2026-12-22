@@ -2,8 +2,8 @@
 
 > **Final-Year Economics Undergraduate | Development Economics & Policy Research | Business & Data Analytics | Content & Media | Climate Activist**  
 > *Department of Economics, University of Dhaka*  
-> **Live Site:** [https://ashikulislamkhan.github.io/portfolio/](https://ashikulislamkhan.github.io/portfolio/)  
-> **Curriculum Vitae:** [https://ashikulislamkhan.github.io/portfolio/cv.html](https://ashikulislamkhan.github.io/portfolio/cv.html)
+> **Live Site:** [https://ashikulislamkhan.github.io/](https://ashikulislamkhan.github.io/)  
+> **Curriculum Vitae:** [https://ashikulislamkhan.github.io/cv.html](https://ashikulislamkhan.github.io/cv.html)
 
 ---
 
@@ -22,7 +22,7 @@ Built based on the iconic **Tomasz Gajda Figma Community Portfolio Template** (`
 
 ## 📝 How to Edit Content from GitHub Anytime
 
-1. Open your repository on GitHub: **[github.com/ashikulislamkhan/portfolio](https://github.com/ashikulislamkhan/portfolio)**
+1. Open your repository on GitHub: **[github.com/ashikulislamkhan/ashikulislamkhan.github.io](https://github.com/ashikulislamkhan/ashikulislamkhan.github.io)**
 2. Click on **`portfolio-data.js`**.
 3. Press the **Pencil icon** (or press the `.` key on your keyboard to open the GitHub web editor).
 4. Update or add items:
